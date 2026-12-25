@@ -14,7 +14,7 @@
      limitations under the License.
 -->
 
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:androidprv="http://schemas.android.com/apk/prv/res/android"
         package="com.android.phone"
         coreApp="true"
@@ -204,12 +204,12 @@
     <application android:name="PhoneApp"
             android:persistent="true"
             android:label="@string/phoneAppLabel"
-            android:icon="@mipmap/ic_launcher_phone"
+            android:icon="@mipmap/hiru_ic_launcher"
             android:allowBackup="false"
             android:supportsRtl="true"
             android:enableOnBackInvokedCallback="false"
             android:defaultToDeviceProtectedStorage="true"
-            android:directBootAware="true" android:networkSecurityConfig="@xml/network_security_config">
+            android:directBootAware="true" android:networkSecurityConfig="@xml/network_security_config" tools:replace="android:icon">
 
         <provider android:name="IccProvider"
                 android:authorities="icc"
